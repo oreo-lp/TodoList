@@ -1,7 +1,6 @@
-import { BrowserRouter , Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Login from './authentication/Login';
-import Register from './authentication/Register';
-import './index.css';
+import './style.css';
 
 
 function App() {
@@ -11,7 +10,7 @@ function App() {
             <div className="App">
                 <Routes>
                     <Route path="/login" element={<Login />} />
-                    <Route path="/register" element={<Register />} />
+                    {/* <Route path="/register" element={<SignUp />} /> */}
                     <Route path="/" element={<Navigate to="/login" replace />} />
                 </Routes>
             </div>
